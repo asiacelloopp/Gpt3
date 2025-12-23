@@ -1,0 +1,154 @@
+/* خطوط عامة */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #00c6ff, #0072ff);
+  color: #333;
+}
+
+/* صفحة تسجيل الدخول */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-box input, .login-box select, .login-box button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* أزرار */
+.btn-primary {
+  background: #00c6ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0072ff;
+}
+
+/* لوحة الموظف والمدير */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.sidebar {
+  background: #0072ff;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+}
+
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: 600;
+}
+
+.sidebar h3 {
+  margin: 0;
+  margin-right: 15px;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  background: #f0f2f5;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+/* بطاقات الموظف */
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* كاميرا الموظف */
+.camera {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+video {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* جدول الموظفين */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #00c6ff;
+  color: #fff;
+}
+
+/* Responsive للهاتف */
+@media (min-width: 768px) {
+  .dashboard {
+    flex-direction: row;
+  }
+  .sidebar {
+    flex-direction: column;
+    width: 220px;
+  }
+  .main {
+    flex: 1;
+  }
+  .cards {
+    flex-direction: row;
+  }
+}
